@@ -1,0 +1,197 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  background-color: #f4f5f9;
+}
+
+/* ---------- Cabecera y menú ---------- */
+.cabecera {
+    background-color: #0d1b6e;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+}
+
+.logo-txt {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d4a017;
+}
+
+.logo-sub {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.cabecera nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.cabecera nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 6px 4px;
+    border-bottom: 2px solid transparent;
+}
+
+.cabecera nav a:hover,
+.cabecera nav a.activo {
+    border-bottom: 2px solid #d4a017;
+    color: #d4a017;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img{
+    width: 45px;
+    height: 45px;
+}
+
+.logo-texto{
+    display: flex;
+    flex-direction: column;
+}
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(rgba(10,15,60,.75), rgba(10,15,60,.75)),
+              url("../img/patio-colegio.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 100px 40px;
+  text-align: center;
+}
+.hero h1 { font-size: 34px; margin-bottom: 15px; }
+.hero p { font-size: 17px; margin-bottom: 25px; }
+.boton {
+  background-color: #d4a017;
+  color: #0d1b6e;
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.boton:hover { background-color: #b98a10; }
+
+/* ---------- Contenedores ---------- */
+.contenedor {
+  max-width: 1140px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+.quienes-somos {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.quienes-somos .texto { flex: 1 1 480px; }
+.quienes-somos .marco-foto { flex: 0 0 340px; }
+h2 { color: #0d1b6e; margin-bottom: 15px; }
+.titulo-centro { text-align: center; }
+
+/* ---------- Marco de foto rectangular ---------- */
+.marco-foto {
+  width: 100%;
+  max-width: 340px;
+  height: 220px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 4px solid #d4a017;
+  box-shadow: 0 5px 14px rgba(0,0,0,.18);
+}
+.marco-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---------- Franja de datos ---------- */
+.datos {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #0d1b6e;
+  padding: 35px 30px;
+  margin: 0;
+}
+.dato {
+  flex: 1 1 200px;
+  text-align: center;
+  color: #fff;
+  border-right: 1px solid rgba(255,255,255,.2);
+}
+.dato:last-child { border-right: none; }
+.dato .num { font-size: 32px; font-weight: bold; color: #d4a017; display: block; }
+.dato .etq { font-size: 14px; }
+
+/* ---------- Recuadro lateral (herramientas, datos extra) ---------- */
+.recuadro {
+  background-color: #fff;
+  border-left: 5px solid #d4a017;
+  padding: 20px 25px;
+  border-radius: 8px;
+  flex: 1 1 260px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.08);
+}
+.recuadro h3 { color: #0d1b6e; margin-bottom: 10px; }
+.recuadro ul { margin-left: 18px; }
+
+/* ---------- Tarjetas ---------- */
+.tarjetas {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 25px;
+}
+.tarjeta {
+  background-color: #0d1b6e;
+  color: #fff;
+  padding: 22px;
+  border-radius: 8px;
+  flex: 1 1 220px;
+  max-width: 250px;
+}
+.tarjeta h3 { color: #d4a017; margin-bottom: 8px; }
+.tarjeta a { color: #fff; font-size: 14px; }
+
+/* ---------- Pie de página ---------- */
+.pie {
+  background-color: #080f45;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 35px 20px;
+  gap: 20px;
+}
+.pie h3 { color: #d4a017; margin-bottom: 10px; }
+.pie ul { list-style: none; }
+.pie a { color: #fff; text-decoration: none; line-height: 1.8; }
+.derechos {
+  text-align: center;
+  background-color: #d4a017;
+  color: #0d1b6e;
+  padding: 10px;
+  font-size: 13px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 700px) {
+  .cabecera { flex-direction: column; text-align: center; }
+  .cabecera nav ul { flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+  .quienes-somos { flex-direction: column; }
+  .dato { border-right: none; }
+}
